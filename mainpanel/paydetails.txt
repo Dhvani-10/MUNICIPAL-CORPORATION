@@ -1,0 +1,11 @@
+website : http://payu.in
+set Test Mode
+user name : bodaliyadhvani@gmail.com
+password : Dhvani@#2006
+https://payu.in/business/developer/api
+MERCHANT_KEY="GBrZgU";
+SALT="WAUCSjtq8nU9yJcDHlYALgyRW6ZFHk7U";
+Card Number : 5123456789012346
+CVV : 123
+Expiry : 05/30
+OTP : 123456

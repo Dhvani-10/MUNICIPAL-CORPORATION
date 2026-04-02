@@ -1,0 +1,78 @@
+/* ================= USER PAGE FIX ================= */
+
+/* Make sure content sidebar ke bahar aaye */
+.user-content {
+    padding: 10px;
+    min-height: 100vh;
+    background-color: #f4f6f9;
+}
+
+/* Page Heading */
+.user-content h2 {
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* Table Styling */
+.user-table {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Table Header */
+.user-table thead {
+    background: linear-gradient(45deg,#111827,#1f2937);
+    color: white;
+}
+
+/* Table Cells */
+.user-table th,
+.user-table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+/* Status Badge */
+.status-active {
+    background: #16a34a;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Buttons */
+.btn-delete {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+.btn-block {
+    background-color: #facc15;
+    color: black;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+.btn-delete:hover {
+    background-color: #b91c1c;
+}
+
+.btn-block:hover {
+    background-color: #eab308;
+}
+
+.status-blocked {
+    background: #dc2626;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+

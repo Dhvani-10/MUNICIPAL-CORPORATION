@@ -1,0 +1,89 @@
+/* Container padding */
+#news .container {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Section Title */
+#news .section-title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#news .section-title p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* News Card */
+.post-item {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 20px;
+}
+
+.post-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Post Date */
+.post-date {
+    font-size: 12px;
+    color: #333;
+    background: #f1f1f1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Post Content */
+.post-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.post-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.post-content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    max-height: 120px; /* scrollable if longer */
+    overflow-y: auto;
+    margin-bottom: 0;
+}
+
+/* Scrollbar styling for details */
+.post-content p::-webkit-scrollbar {
+    width: 6px;
+}
+
+.post-content p::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+}
+
+.post-content p::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .post-content p {
+        max-height: 100px;
+    }
+}
+
+@media (max-width: 575px) {
+    .post-item {
+        margin-bottom: 20px;
+    }
+}

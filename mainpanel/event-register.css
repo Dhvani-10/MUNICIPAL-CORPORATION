@@ -1,0 +1,74 @@
+#event-register .container{
+    padding: 60px 0;
+}
+
+/* Card */
+.register-card{
+    background: #fff;
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Event Title */
+.event-name{
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Event Info */
+.event-info{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* Success Message */
+.success-msg{
+    background: #f1f1f1;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Form */
+.form-group{
+    margin-bottom: 15px;
+}
+
+.form-group label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-group input{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-group input:focus{
+    outline: none;
+    border-color: #999;
+}
+
+/* Button */
+.submit-btn{
+    background: #f1f1f1;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover{
+    background: #e0e0e0;
+}

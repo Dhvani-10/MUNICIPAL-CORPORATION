@@ -1,0 +1,67 @@
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* Main content area */
+.main-content {
+    margin-left: 220px;   /* Same as sidebar width */
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;   /* Horizontal center */
+    align-items: flex-start;   /* Top aligned */
+}
+
+/* News Form Box */
+.box {
+    width: 70%;
+    max-width: 800px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.08);
+}
+
+/* Headings */
+.box h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0d3b66;
+}
+
+/* Form styling */
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #0d3b66;
+    outline: none;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #0d3b66;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #145da0;
+}

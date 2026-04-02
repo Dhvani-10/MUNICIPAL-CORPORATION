@@ -1,0 +1,79 @@
+/* Container spacing */
+#events .container {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Section Title */
+#events .section-title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#events .section-title p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Event Card */
+#events .post-item {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    padding: 25px;
+}
+
+#events .post-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Title */
+#events .post-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* Date & Location */
+#events .event-date,
+#events .event-location {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+#events .event-date i,
+#events .event-location i {
+    margin-right: 6px;
+    color: #888;
+}
+
+/* Attractive Register Button */
+#events .register-btn {
+    margin-top: 15px;
+    background: #f1f1f1;
+    color: #333;
+    text-align: center;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+#events .register-btn:hover {
+    background: #e0e0e0;
+}
+
+/* Responsive */
+@media (max-width: 575px) {
+    #events .post-item {
+        margin-bottom: 20px;
+    }
+}

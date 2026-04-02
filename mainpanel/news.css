@@ -1,0 +1,21 @@
+#news .post-item {
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+#news .post-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+#news .post-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+#news .post-date {
+  background-color: var(--accent-color);
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 13px;
+}

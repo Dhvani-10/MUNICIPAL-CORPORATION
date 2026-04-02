@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+    position: fixed;
+    width: 230px;
+    height: 100vh;
+    background: linear-gradient(to bottom, #1c3b57, #295f7a);
+    padding-top: 20px;
+    overflow-y: auto;
+}
+
+.sidebar .logo {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Sidebar Links */
+.sidebar a {
+    display: block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+    position: relative;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: rgba(255,255,255,0.15);
+    padding-left: 25px;
+}
+
+/* ===== Dropdown Styling ===== */
+
+.dropdown-btn {
+    cursor: pointer;
+}
+
+.dropdown-container {
+    display: none;
+    background-color: rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.dropdown-container a {
+    padding-left: 45px;
+    font-size: 14px;
+}
+
+/* Show dropdown when active */
+.dropdown.active .dropdown-container {
+    display: block;
+}
+
+/* Arrow styling */
+.dropdown-btn .arrow {
+    float: right;
+    transition: transform 0.3s ease;
+}
+
+/* Rotate arrow when open */
+.dropdown.active .arrow {
+    transform: rotate(180deg);
+}
+
+/* Icons spacing */
+.sidebar i {
+    margin-right: 10px;
+    width: 18px;
+    text-align: center;
+}
+
+/* ===== Main Content ===== */
+.main-content {
+    margin-left: 230px;
+    padding: 20px;
+}
+
+/* ===== Topbar ===== */
+.topbar {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+}
