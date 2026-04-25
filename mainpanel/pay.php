@@ -2,7 +2,6 @@
 session_start();
 $conn = mysqli_connect("localhost","root","","nmc");
 
-// LOGIN CHECK
 if(!isset($_SESSION['user_id'])){
     echo "<script>alert('Please Login First'); window.location='login.php';</script>";
     exit();
@@ -10,7 +9,7 @@ if(!isset($_SESSION['user_id'])){
 
 $tax_id = $_GET['tax_id'];
 
-// FETCH DATA
+
 $data = mysqli_query($conn,"
 SELECT taxes.*, register.username, register.email, register.contact 
 FROM taxes 
@@ -36,27 +35,26 @@ $tax = mysqli_fetch_assoc($data);
 
 <h3 class="text-center">Tax Payment</h3>
 
-<!-- USER DETAILS -->
+
 <p><b>Name:</b> <?php echo $tax['username']; ?></p>
 <p><b>Email:</b> <?php echo $tax['email']; ?></p>
 <p><b>Mobile:</b> <?php echo $tax['contact']; ?></p>
 
 <hr>
 
-<!-- TAX DETAILS -->
+
 <p><b>Tax Type:</b> <?php echo $tax['tax_types']; ?></p>
 <p><b>Amount:</b> ₹ <?php echo $tax['amount']; ?></p>
 
 <hr>
 
-<!-- 🔥 PAY FORM -->
 <form action="payu_payment.php" method="post">
 
 <input type="hidden" name="amount" value="<?php echo $tax['amount']; ?>">
 <input type="hidden" name="name" value="<?php echo $tax['username']; ?>">
 <input type="hidden" name="email" value="<?php echo $tax['email']; ?>">
 
-<!-- 🔥 MOST IMPORTANT FIX -->
+
 <input type="hidden" name="tax_id" value="<?php echo $tax_id; ?>">
 
 <div class="text-center">

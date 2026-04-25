@@ -4,7 +4,7 @@
 session_start();
 $conn = mysqli_connect("localhost","root","","nmc");
 
-// INCLUDE
+
 require_once('email/vendor/PHPMailer/src/PHPMailer.php');
 require_once('email/vendor/PHPMailer/src/SMTP.php');
 require_once('email/vendor/PHPMailer/src/Exception.php');
@@ -13,26 +13,25 @@ require_once('tcpdf/tcpdf.php');
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
-// VALUES
+
 $status = $_POST["status"] ?? "";
 $firstname = $_POST["firstname"] ?? "";
 $amount = $_POST["amount"] ?? "";
 $txnid = $_POST["txnid"] ?? "";
 $email = $_POST["email"] ?? "";
 
-// tax_id
+
 $tax_id = $_POST['udf1'] ?? $_SESSION['tax_id'] ?? "";
 
-// FETCH
+
 $tax_data = mysqli_query($conn,"SELECT * FROM taxes WHERE id='$tax_id'");
 $tax = mysqli_fetch_assoc($tax_data);
 
-// MAIN
 if($status == "success" && $tax_id != ""){
 
     mysqli_query($conn,"UPDATE taxes SET status='paid' WHERE id='$tax_id'");
 
-    // ===== PDF DESIGN =====
+   
     $pdf = new TCPDF();
     $pdf->AddPage();
 
@@ -106,7 +105,7 @@ $html = "
 
     $pdf->writeHTML($html);
 
-    // PATH
+   
     $folder = __DIR__ . "/receipts/";
     if (!is_dir($folder)) {
         mkdir($folder, 0777, true);
@@ -115,7 +114,7 @@ $html = "
     $file = $folder . "receipt_" . $txnid . ".pdf";
     $pdf->Output($file, 'F');
 
-    // ===== EMAIL =====
+    
     $mail = new PHPMailer(true);
 
     try{
@@ -124,7 +123,7 @@ $html = "
         $mail->SMTPAuth = true;
 
         $mail->Username = 'bodaliyadhvani@gmail.com';
-        $mail->Password = 'hpvy thoh rgyg ppre';
+        $mail->Password = 'xaon qrco kplz qzcx';
 
         $mail->SMTPSecure = 'tls';
         $mail->Port = 587;

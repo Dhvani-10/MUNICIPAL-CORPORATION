@@ -13,13 +13,13 @@ body{
     background:#f4f6f9;
 }
 
-/* MAIN FIX */
+
 .container{
-    margin-left:240px;  /* sidebar space */
+    margin-left:240px;  
     padding:20px;
 }
 
-/* CARD */
+
 .card{
     margin-top:40px;
     padding:20px;
@@ -37,7 +37,7 @@ body{
 <div class="container">
 <div class="card">
 
-<!-- 🔥 BACK BUTTON -->
+
 <div class="mb-3">
     <a href="payment_dashboard.php" class="btn btn-secondary">
         ⬅ Back to Dashboard

@@ -1,16 +1,16 @@
 <?php
 $conn = mysqli_connect("localhost","root","","nmc");
 
-// TOTAL
+
 $total = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM taxes"));
 
-// PAID
+
 $paid = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as paid FROM taxes WHERE status='paid'"));
 
-// UNPAID
+
 $unpaid = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as unpaid FROM taxes WHERE status='unpaid'"));
 
-// TOTAL AMOUNT
+
 $amount = mysqli_fetch_assoc(mysqli_query($conn,"SELECT SUM(amount) as total_amount FROM taxes WHERE status='paid'"));
 ?>
 
@@ -22,36 +22,36 @@ $amount = mysqli_fetch_assoc(mysqli_query($conn,"SELECT SUM(amount) as total_amo
 
 <style>
 
-/* RESET */
+
 body{
     margin:0;
     padding:0;
     background:#f4f6f9;
 }
 
-/* 🔥 PERFECT CENTER FIX */
+
 .main-content{
-    margin-left:150px; /* sidebar */
+    margin-left:150px; 
     width:calc(100% - 220px);
     display:flex;
     justify-content:center;
 }
 
-/* INNER BOX */
+
 .content-wrapper{
     width:100%;
     max-width:1000px;
     padding:40px 20px;
 }
 
-/* TITLE */
+
 h2{
     text-align:center;
     font-weight:600;
     margin-bottom:40px;
 }
 
-/* CARD */
+
 .card{
     border:none;
     border-radius:12px;
@@ -60,12 +60,12 @@ h2{
     transition:0.3s;
 }
 
-/* HOVER */
+
 .card-hover:hover{
     transform:translateY(-4px);
 }
 
-/* COLORS */
+
 .card-total{border-left:5px solid #5c7cfa;}
 .card-paid{border-left:5px solid #40c057;}
 .card-unpaid{border-left:5px solid #fa5252;}
@@ -74,7 +74,7 @@ h2{
 .card-manage{border-left:5px solid #339af0;}
 .card-details{border-left:5px solid #868e96;}
 
-/* TEXT */
+
 .card h4{
     margin-bottom:10px;
     color:#555;
@@ -85,13 +85,12 @@ h2{
     font-weight:bold;
 }
 
-/* REMOVE UNDERLINE */
+
 a, a:hover{
     text-decoration:none !important;
     color:inherit;
 }
 
-/* ICON SPACING */
 .card p{
     margin-top:10px;
 }

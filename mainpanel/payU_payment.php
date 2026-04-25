@@ -1,13 +1,12 @@
 <?php
 session_start();
 
-// 🔥 GET DATA FROM pay.php (SAFE)
 $amount = isset($_POST['amount']) ? $_POST['amount'] : "";
 $firstname = isset($_POST['name']) ? $_POST['name'] : "";
 $email = isset($_POST['email']) ? $_POST['email'] : "";
 $tax_id = isset($_POST['tax_id']) ? $_POST['tax_id'] : "";
 
-// 🔥 SAVE tax_id FOR SUCCESS PAGE
+
 $_SESSION['tax_id'] = $tax_id;
 
 $MERCHANT_KEY = "GBrZgU";
@@ -20,7 +19,7 @@ $productinfo = "Tax Payment";
 $surl = "http://localhost/MUNICIPAL%20CORPORATION/mainpanel/pay_success.php";
 $furl = "http://localhost/MUNICIPAL%20CORPORATION/mainpanel/pay_failure.php";
 
-// HASH GENERATE
+
 $hash_string = $MERCHANT_KEY.'|'.$txnid.'|'.$amount.'|'.$productinfo.'|'.$firstname.'|'.$email.'|'.$tax_id.'||||||||||'.$SALT;
 $hash = strtolower(hash('sha512', $hash_string));
 ?>
@@ -39,7 +38,7 @@ $hash = strtolower(hash('sha512', $hash_string));
 <input type="hidden" name="firstname" value="<?php echo $firstname; ?>" />
 <input type="hidden" name="email" value="<?php echo $email; ?>" />
 
-<!-- 🔥 VERY IMPORTANT (ADD THIS ONLY) -->
+
 <input type="hidden" name="udf1" value="<?php echo $tax_id; ?>" />
 
 <input type="hidden" name="surl" value="<?php echo $surl; ?>" />

@@ -4,7 +4,7 @@ include 'includes/slider.php';
 
 $conn = mysqli_connect("localhost","root","","nmc");
 
-/* ===== Data ===== */
+
 $total = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM complaints"))['total'];
 
 $feedback = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM feedback"))['total'];
@@ -20,14 +20,14 @@ $events = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM e
 
 <style>
 
-/* ===== Main Section ===== */
+
 .dashboard-section{
     margin-left:150px;
     padding:50px 30px;
     text-align:center;
 }
 
-/* ===== Heading ===== */
+
 .dashboard-title{
     font-size:32px;
     font-weight:600;
@@ -35,7 +35,7 @@ $events = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM e
     margin-bottom:30px;
 }
 
-/* ===== Cards ===== */
+
 .dashboard-cards{
     display:flex;
     gap:25px;
@@ -53,7 +53,7 @@ $events = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM e
     color:#333;
 }
 
-/* Light Gradient Colors */
+
 .card:nth-child(1){
     background:linear-gradient(135deg,#dbeafe,#bfdbfe);
 }
@@ -82,14 +82,14 @@ $events = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM e
     font-size:14px;
 }
 
-/* ===== Chart Center ===== */
+
 .chart-container{
     display:flex;
     justify-content:center;
     align-items:center;
 }
 
-/* Bigger Chart */
+
 #chart{
     max-width:420px;
     max-height:420px;
@@ -100,12 +100,12 @@ $events = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM e
 
 <div class="dashboard-section">
 
-    <!-- 🔥 Heading -->
+   
     <div class="dashboard-title">
         📊 Committee Dashboard
     </div>
 
-    <!-- 🔥 Cards (Limited + Clean) -->
+   
     <div class="dashboard-cards">
 
         <div class="card">
@@ -130,7 +130,7 @@ $events = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM e
 
     </div>
 
-    <!-- 🔥 Centered Pie Chart -->
+   
     <div class="chart-container">
         <canvas id="chart"></canvas>
     </div>
@@ -138,7 +138,7 @@ $events = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM e
 </div>
 
 
-<!-- ===== Chart JS ===== -->
+
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
 <script>

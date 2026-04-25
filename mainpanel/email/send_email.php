@@ -15,7 +15,7 @@ try{
     $mail->Host = 'smtp.gmail.com';
     $mail->SMTPAuth = true;
     $mail->Username = 'bodaliyadhvani@gmail.com';
-    $mail->Password = 'hpvy thoh rgyg ppre';
+    $mail->Password = 'xaon qrco kplz qzcx';
     $mail->SMTPSecure = 'tls';
     $mail->Port = 587;
 
@@ -39,7 +39,7 @@ try{
     echo $mail->ErrorInfo;
 }
 
-// ✅ Finally redirect to login
+
 header("Location: login.php");
 exit;
 ?>

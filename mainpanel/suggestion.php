@@ -28,7 +28,7 @@ if(isset($_POST['submit'])){
 
 <main class="main">
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
   <div class="container position-relative">
     <h1>Suggestion</h1>
@@ -47,7 +47,7 @@ if(isset($_POST['submit'])){
 
     <div class="section-title" style="text-align:center;">
       <h2>Give Your Suggestion</h2>
-      <p>Share your valuable feedback with Navsari Municipal Corporation</p>
+      <p>Share your valuable Suggestion with Navsari Municipal Corporation</p>
     </div>
 
     <div style="max-width:600px; margin:auto;">

@@ -5,7 +5,7 @@ if(!$conn){
     die("Connection Failed: ".mysqli_connect_error());
 }
 
-// ADD
+
 if(isset($_POST['add'])){
     $title = $_POST['title'];
     $description = $_POST['description'];
@@ -20,7 +20,7 @@ if(isset($_POST['add'])){
     }
 }
 
-// DELETE
+
 if(isset($_GET['delete'])){
     $id = $_GET['delete'];
 
@@ -31,7 +31,7 @@ if(isset($_GET['delete'])){
     }
 }
 
-// EDIT FETCH
+
 $edit_data = null;
 if(isset($_GET['edit'])){
     $id = $_GET['edit'];
@@ -39,7 +39,7 @@ if(isset($_GET['edit'])){
     $edit_data = mysqli_fetch_assoc($res);
 }
 
-// UPDATE
+
 if(isset($_POST['update'])){
     $id = $_POST['id'];
     $title = $_POST['title'];

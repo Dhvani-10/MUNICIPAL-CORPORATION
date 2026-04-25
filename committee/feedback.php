@@ -5,7 +5,7 @@ if(!$conn){
     die("Database Connection Failed: " . mysqli_connect_error());
 }
 
-// DELETE
+
 if(isset($_GET['delete'])){
     $id = $_GET['delete'];
 
@@ -18,7 +18,7 @@ if(isset($_GET['delete'])){
     }
 }
 
-// FETCH DATA
+
 $query = "SELECT * FROM feedback ORDER BY id DESC";
 $result = mysqli_query($conn,$query);
 
@@ -37,13 +37,13 @@ body{
     background:#f4f7fb;
 }
 
-/* TITLE */
+
 .page-title{
     text-align:center;
     margin:20px;
 }
 
-/* CARD */
+
 .card-box{
     width:95%;
     margin:auto;
@@ -54,7 +54,7 @@ body{
     border-left:5px solid #2563eb;
 }
 
-/* TABLE */
+
 .table{
     width:100%;
     border-collapse:collapse;
@@ -75,7 +75,7 @@ body{
     border-bottom:1px solid #e5e7eb;
 }
 
-/* DELETE BUTTON */
+
 .btn-danger{
     background:#ef4444;
     color:white;

@@ -5,17 +5,17 @@
 $conn = mysqli_connect("localhost","root","","nmc");
 if(!$conn){ die("Database Connection Failed"); }
 
-// ===== COUNTS =====
+
 $totalUsers = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM register"))['total'];
 $totalComplaints = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM complaints"))['total'];
 $totalPending = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM complaints WHERE status='Pending'"))['total'];
 $totalProjects = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM projects"))['total'];
 
-// Upcoming Events (date >= today)
+
 $today = date("Y-m-d");
 $totalEvents = mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) as total FROM events WHERE event_date >= '$today'"))['total'];
 
-// Latest News (latest entry, ignore exact date)
+
 $latestNewsData = mysqli_fetch_assoc(mysqli_query($conn,"
     SELECT COUNT(*) as total 
     FROM news 
@@ -23,7 +23,7 @@ $latestNewsData = mysqli_fetch_assoc(mysqli_query($conn,"
 "));
 $totalNews = $latestNewsData['total'];
 
-// ===== Department-wise complaints =====
+
 $deptData = mysqli_query($conn,"
     SELECT d.dept_name, COUNT(c.id) as total 
     FROM complaints c
@@ -46,7 +46,7 @@ body{
     font-family:'Poppins', sans-serif;
 }
 
-/* Heading */
+
 .dashboard-title{
     text-align:center;
     font-size:32px;
@@ -55,7 +55,7 @@ body{
     margin-bottom:30px;
 }
 
-/* Cards */
+
 .card-dashboard{
     border-radius:15px;
     padding:20px;
@@ -67,7 +67,7 @@ body{
     transform: translateY(-5px);
 }
 
-/* Soft Colors */
+
 .bg-soft-primary{ background:#e7f1ff; color:#0d6efd; }
 .bg-soft-success{ background:#e6f7f1; color:#00a86b; }
 .bg-soft-danger{ background:#ffecec; color:#dc3545; }
@@ -75,7 +75,7 @@ body{
 .bg-soft-info{ background:#e8f7ff; color:#0dcaf0; }
 .bg-soft-dark{ background:#f1f1f1; color:#333; }
 
-/* Chart Layout */
+
 .chart-row{
     display:flex;
     flex-wrap:wrap;
@@ -88,11 +88,11 @@ body{
     padding:20px;
     border-radius:18px;
     box-shadow:0 8px 25px rgba(0,0,0,0.08);
-    width:48%; /* दो chart side-by-side */
-    height:400px;  /* medium size */
+    width:48%; 
+    height:400px;  
 }
 
-/* Responsive */
+
 @media (max-width:768px){
     .chart-box{
         width:100%;
@@ -104,10 +104,10 @@ body{
 
 <div class="content-area">
 
-<!-- HEADING -->
+
 <h2 class="dashboard-title">Municipal Corporation Admin Dashboard</h2>
 
-<!-- CARDS -->
+
 <div class="row g-4">
 
     <div class="col-md-4">
@@ -154,15 +154,15 @@ body{
 
 </div>
 
-<!-- CHARTS -->
+
 <div class="chart-row">
 
-    <!-- BAR -->
+  
     <div class="chart-box">
         <canvas id="barChart"></canvas>
     </div>
 
-    <!-- LINE -->
+    
     <div class="chart-box">
         <canvas id="lineChart"></canvas>
     </div>
@@ -174,7 +174,7 @@ body{
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
 <script>
-// BAR CHART (responsive, moderate size)
+
 new Chart(document.getElementById('barChart'), {
     type: 'bar',
     data: {
@@ -206,7 +206,7 @@ new Chart(document.getElementById('barChart'), {
     }
 });
 
-// LINE CHART (Department-wise complaints, dynamic)
+
 new Chart(document.getElementById('lineChart'), {
     type: 'line',
     data: {

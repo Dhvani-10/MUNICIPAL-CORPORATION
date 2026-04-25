@@ -6,7 +6,7 @@
         <?php include("header.php"); ?> 
         <main class="main">
 
-         <!-- Page Title -->
+       
     <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
       <div class="container position-relative">
         <h1>Service Details</h1>
@@ -17,7 +17,7 @@
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
    <?php
 $service = $_GET['service'] ?? 'urban';
@@ -27,7 +27,7 @@ $service = $_GET['service'] ?? 'urban';
   <div class="container">
     <div class="row gy-4">
 
-      <!-- LEFT SIDE -->
+   
       <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
 
          <?php if($service == 'water') { ?>
@@ -102,7 +102,7 @@ $service = $_GET['service'] ?? 'urban';
 
       </div>
 
-      <!-- RIGHT SIDE -->
+      
       <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
 
         <?php if($service == 'water') { ?>

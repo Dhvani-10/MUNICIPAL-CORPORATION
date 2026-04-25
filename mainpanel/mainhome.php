@@ -5,7 +5,7 @@
     <body>
         <?php include("header.php"); ?> 
         <main class="main">
-             <!-- Hero Section -->
+           
     <section id="hero" class="hero section dark-background">
 
       <div class="info d-flex align-items-center">
@@ -51,9 +51,9 @@
 
       </div>
 
-    </section><!-- /Hero Section -->
+    </section>
 
-    <!-- Get Started Section -->
+  
     <section id="get-started" class="get-started section">
 
       <div class="container">
@@ -85,21 +85,21 @@
               </p>
             </div>
       </div>
-    </section><!-- /Get Started Section -->
+    </section>
 
-    <!-- Constructions Section -->
+   
 <section id="constructions" class="constructions section">
 
-  <!-- Section Title -->
+ 
   <div class="container section-title" data-aos="fade-up">
     <h2>Navsari Municipal Corporation</h2>
     <p>Delivering smart governance, sustainable development, and quality urban life for every citizen of Navsari.</p>
-  </div><!-- End Section Title -->
+  </div>
 
   <div class="container">
     <div class="row gy-4">
 
-      <!-- BOX 1 -->
+     
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
         <div class="card-item">
           <div class="row">
@@ -121,7 +121,7 @@
         </div>
       </div>
 
-      <!-- BOX 2 -->
+     
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
         <div class="card-item">
           <div class="row">
@@ -143,7 +143,7 @@
         </div>
       </div>
 
-      <!-- BOX 3 -->
+     
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
         <div class="card-item">
           <div class="row">
@@ -165,7 +165,7 @@
         </div>
       </div>
 
-      <!-- BOX 4 -->
+     
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
   <div class="card-item">
     <div class="row">
@@ -191,7 +191,7 @@
     </div>
   </div>
 
-</section><!-- /Constructions Section -->
+</section>
 
     <section id="alt-services" class="alt-services section">
 
@@ -220,7 +220,7 @@
               enterprises in steel, textiles, and hydroelectric power, setting new standards for business excellence.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="400">
           <i class="bi bi-mortarboard flex-shrink-0"></i>
@@ -231,7 +231,7 @@
               establishment of prestigious institutions that continue to shape India’s future.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="500">
           <i class="bi bi-globe flex-shrink-0"></i>
@@ -242,7 +242,7 @@
               making the Tata name synonymous with trust, integrity, and innovation.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="600">
           <i class="bi bi-star flex-shrink-0"></i>
@@ -253,28 +253,28 @@
               celebrating his legacy as a symbol of inspiration, leadership, and national progress.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
       </div>
     </div>
 
   </div>
 
-</section><!-- /Alt Services Section -->
+</section>
 
-    <!-- Services Section -->
+   
     <section id="services" class="services section light-background">
 
-      <!-- Section Title -->
+      
       <div class="container section-title" data-aos="fade-up">
         <h2>Services</h2>
         <p>Providing a range of municipal services to the residents of Navsari for a clean, safe, and well-maintained city.</p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container">
   <div class="row gy-4">
 
-   <!-- Service 1: Birth Certificate -->
+   
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="service-item position-relative">
               <div class="icon">
@@ -289,7 +289,7 @@
             </div>
           </div>
 
-    <!-- Service 2 -->
+    
     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
       <div class="service-item position-relative">
         <div class="icon">
@@ -303,7 +303,7 @@
       </div>
     </div>
 
-    <!-- Service 3 -->
+  
 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
   <div class="service-item position-relative">
     <div class="icon">
@@ -317,7 +317,7 @@
   </div>
 </div>
 
-    <!-- Service 2: Non-Criminal Certificate -->
+    
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="service-item position-relative">
               <div class="icon">
@@ -331,7 +331,7 @@
             </div>
           </div>
 
-    <!-- Service 5 -->
+   
     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
       <div class="service-item position-relative">
         <div class="icon">
@@ -345,7 +345,7 @@
       </div>
     </div>
 
-    <!-- Service 6 -->
+    
     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
       <div class="service-item position-relative">
         <div class="icon">
@@ -361,14 +361,14 @@
 
   </div>
 </div>
-</section><!-- /Services Section -->
+</section>
 
-<!-- Features Section -->
+
 <section id="features" class="features section">
 
   <div class="container">
 
-    <!-- Tabs -->
+    
     <ul class="nav nav-tabs row g-2 d-flex" data-aos="fade-up" data-aos-delay="100">
 
       <li class="nav-item col-3">
@@ -399,7 +399,7 @@
 
     <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
 
-      <!-- TAB 1 -->
+     
       <div class="tab-pane fade active show" id="features-tab-1">
         <div class="row">
           <div class="col-lg-6 d-flex flex-column justify-content-center">
@@ -419,7 +419,7 @@
         </div>
       </div>
 
-      <!-- TAB 2 -->
+      
       <div class="tab-pane fade" id="features-tab-2">
         <div class="row">
           <div class="col-lg-6 d-flex flex-column justify-content-center">
@@ -439,7 +439,7 @@
         </div>
       </div>
 
-      <!-- TAB 3 -->
+     
       <div class="tab-pane fade" id="features-tab-3">
         <div class="row">
           <div class="col-lg-6 d-flex flex-column justify-content-center">
@@ -459,7 +459,7 @@
         </div>
       </div>
 
-      <!-- TAB 4 -->
+      
       <div class="tab-pane fade" id="features-tab-4">
         <div class="row">
           <div class="col-lg-6 d-flex flex-column justify-content-center">
@@ -491,7 +491,7 @@ $conn = mysqli_connect("localhost","root","","nmc");
 $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
 ?>
 
-<!-- Latest Projects Section -->
+
 <section id="home-projects" class="projects section">
 
   <div class="container section-title">
@@ -516,13 +516,13 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
               <?php echo substr($row['short_desc'],0,80); ?>...
             </p>
 
-            <!-- VIEW IMAGE -->
+            
             <a href="assets/img/projects/<?php echo $row['image1']; ?>" 
                class="glightbox preview-link">
                <i class="bi bi-zoom-in"></i>
             </a>
 
-            <!-- DETAILS PAGE -->
+           
             <a href="project-details.php?id=<?php echo $row['id']; ?>" 
                class="details-link">
                <i class="bi bi-link-45deg"></i>
@@ -541,7 +541,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
 
 </section>
 
-    <!-- City Updates Section -->
+   
 <section id="city-updates" class="recent-blog-posts section">
 
   <div class="container section-title" data-aos="fade-up">
@@ -552,7 +552,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
   <div class="container">
     <div class="row gy-4">
 
-      <!-- Update 1 -->
+     
       <div class="col-xl-4 col-md-6">
         <div class="post-item h-100 p-4 border rounded">
           <h4>Night Traffic Diversion Plan</h4>
@@ -565,7 +565,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
         </div>
       </div>
 
-      <!-- Update 2 -->
+      
       <div class="col-xl-4 col-md-6">
         <div class="post-item h-100 p-4 border rounded">
           <h4>Digital Complaint Tracking System</h4>
@@ -578,7 +578,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
         </div>
       </div>
 
-      <!-- Update 3 -->
+      
       <div class="col-xl-4 col-md-6">
         <div class="post-item h-100 p-4 border rounded">
           <h4>Public Wi-Fi Expansion</h4>
@@ -596,7 +596,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
 
 </section>
 
-    <!-- Testimonials Section -->
+   
 <section id="testimonials" class="testimonials section">
 
   <div class="container section-title" data-aos="fade-up">
@@ -646,7 +646,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
           </div>
         </div>
 
-        <!-- 4 STAR -->
+       
         <div class="swiper-slide">
           <div class="testimonial-item">
             <img src="assets/img/s8.jpg" class="testimonial-img">
@@ -665,7 +665,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
           </div>
         </div>
 
-        <!-- 3.5 STAR -->
+        
         <div class="swiper-slide">
           <div class="testimonial-item">
             <img src="assets/img/s11.jpg" class="testimonial-img">
@@ -684,7 +684,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
           </div>
         </div>
 
-        <!-- 3 STAR -->
+       
         <div class="swiper-slide">
           <div class="testimonial-item">
             <img src="assets/img/r5.jpg" class="testimonial-img">
@@ -703,7 +703,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
           </div>
         </div>
 
-        <!-- 2 STAR -->
+        
         <div class="swiper-slide">
           <div class="testimonial-item">
             <img src="assets/img/r2.jpg" class="testimonial-img">
@@ -722,7 +722,7 @@ $result = mysqli_query($conn,"SELECT * FROM projects ORDER BY id DESC");
           </div>
         </div>
 
-        <!-- 1 STAR -->
+       
         <div class="swiper-slide">
           <div class="testimonial-item">
             <img src="assets/img/r1.jpg" class="testimonial-img">

@@ -1,7 +1,7 @@
 <?php
 $conn = mysqli_connect("localhost","root","","nmc");
 
-// ✅ PHPMailer include (ADD KIYA)
+
 require '../mainpanel/email/vendor/PHPMailer/src/PHPMailer.php';
 require '../mainpanel/email/vendor/PHPMailer/src/SMTP.php';
 require '../mainpanel/email/vendor/PHPMailer/src/Exception.php';
@@ -11,9 +11,7 @@ use PHPMailer\PHPMailer\Exception;
 
 $dept_id = $_GET['dept_id'];
 
-/* =======================
-   STATUS UPDATE CODE
-======================= */
+
 
 if(isset($_GET['action']) && isset($_GET['id'])){
 
@@ -33,29 +31,29 @@ if(isset($_GET['action']) && isset($_GET['id'])){
         $status = "Completed";
     }
 
-    // ✅ GET USER EMAIL (ADD KIYA)
+  
     $getData = mysqli_fetch_assoc(mysqli_query($conn,"SELECT full_name,email FROM complaints WHERE id='$id'"));
     $user_email = $getData['email'];
     $user_name = $getData['full_name'];
 
-    // UPDATE STATUS
+    
     mysqli_query($conn,"UPDATE complaints SET status='$status' WHERE id='$id'");
 
-    // ✅ EMAIL SEND (ADD KIYA)
+   
     $mail = new PHPMailer(true);
     try {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
         $mail->Username = 'bodaliyadhvani@gmail.com';
-        $mail->Password = 'hpvy thoh rgyg ppre';
+        $mail->Password = 'xaon qrco kplz qzcx';
         $mail->SMTPSecure = 'tls';
         $mail->Port = 587;
 
         $mail->setFrom('bodaliyadhvani@gmail.com', 'NMC Complaint System');
         $mail->addAddress($user_email, $user_name);
 
-        // ✅ Different message based on status
+       
         if($status == "Approved"){
             $msg = "Your complaint has been approved.";
         }
@@ -75,16 +73,14 @@ if(isset($_GET['action']) && isset($_GET['id'])){
         $mail->send();
 
     } catch (Exception $e) {
-        // agar mail fail ho to bhi system rukega nahi
+       
     }
 
     header("Location: ".$_SERVER['PHP_SELF']."?dept_id=".$dept_id);
     exit();
 }
 
-/* =======================
-   FETCH DATA
-======================= */
+
 
 $query = mysqli_query($conn,"
 SELECT complaints.*, departments.dept_name 
@@ -191,7 +187,7 @@ tr:hover{
 
 <div class="container">
 
-<!-- ✅ BETTER LOOKING BUTTON -->
+
 <a href="complaint-dashboard.php" class="back-btn">
 ← Back to Dashboard
 </a>

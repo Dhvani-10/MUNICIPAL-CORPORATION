@@ -5,7 +5,7 @@ if(!$conn){
     die("Connection Failed: ".mysqli_connect_error());
 }
 
-// DELETE
+
 if(isset($_GET['delete'])){
     $id = $_GET['delete'];
     mysqli_query($conn,"DELETE FROM suggestions WHERE id='$id'");
@@ -25,13 +25,13 @@ body{
     background:#f4f7fb;
 }
 
-/* HEADING */
+
 h2{
     text-align:center;
     margin-top:20px;
 }
 
-/* TABLE */
+
 table{
     width:90%;
     margin:20px auto;
@@ -51,7 +51,7 @@ td, th{
     border:1px solid #ddd;
 }
 
-/* DELETE BUTTON */
+
 .delete{
     color:red;
     font-weight:bold;

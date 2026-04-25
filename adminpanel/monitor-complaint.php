@@ -1,7 +1,7 @@
 <?php
 $conn = mysqli_connect("localhost","root","","nmc");
 
-/* ===== Fetch All Complaints ===== */
+
 $query = mysqli_query($conn,"
 SELECT complaints.*, departments.dept_name
 FROM complaints
@@ -9,7 +9,7 @@ JOIN departments ON complaints.department_id = departments.id
 ORDER BY complaints.id DESC
 ");
 
-/* ===== Total Count ===== */
+
 $count_query = mysqli_query($conn,"SELECT COUNT(*) as total FROM complaints");
 $total = mysqli_fetch_assoc($count_query)['total'];
 ?>
@@ -68,7 +68,7 @@ tr:hover{
     background:#f1f5f9;
 }
 
-/* Status Colors */
+
 .pending{ color:orange; font-weight:bold; }
 .approved{ color:green; font-weight:bold; }
 .rejected{ color:red; font-weight:bold; }

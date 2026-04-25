@@ -5,7 +5,7 @@
     <body>
         <?php include("header.php"); ?> 
         <main class="main">
-            <!-- Page Title -->
+            
     <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
       <div class="container position-relative">
         <h1>Contact</h1>
@@ -16,9 +16,9 @@
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
-    <!-- Contact Section -->
+   
     <section id="contact" class="contact section">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -31,7 +31,7 @@
               <h3>Address</h3>
               <p> Near Vegetable Market, Dudhiya Talav, Sakbhaji Market, Navsari, Gujarat 396445</p>
             </div>
-          </div><!-- End Info Item -->
+          </div>
 
           <div class="col-lg-3 col-md-6">
             <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="300">
@@ -39,7 +39,7 @@
               <h3>Call Us</h3>
               <p>02634 262 339</p>
             </div>
-          </div><!-- End Info Item -->
+          </div>
 
           <div class="col-lg-3 col-md-6">
             <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="400">
@@ -47,14 +47,14 @@
               <h3>Email Us</h3>
               <p>mc-nmc@gujarat.gov.in</p>
             </div>
-          </div><!-- End Info Item -->
+          </div>
 
         </div>
 
         <div class="row gy-4 mt-1">
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3710.894330622654!2d72.92738991533247!3d20.95110898740156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be0ebda93e9fc1f%3A0xf8c1a0efdf4b6e03!2sNavsari%20Municipal%20Corporation!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" frameborder="0" style="border:0; width: 100%; height: 400px;" allowfullscreen="" loading="lazy"></iframe>
-        </div><!-- End Google Maps -->
+        </div>
 
           <div class="col-lg-6" style="padding: 20px;">
   <h3 style="text-align:center; color:#424344; margin-bottom:15px;">Department Wise Helpline Numbers</h3>
@@ -100,7 +100,7 @@
 
       </div>
 
-    </section><!-- /Contact Section -->
+    </section>
         </main>
         <?php include("footer.php"); ?> 
         <?php include("jslink.php"); ?> 

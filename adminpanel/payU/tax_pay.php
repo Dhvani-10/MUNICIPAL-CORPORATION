@@ -3,7 +3,6 @@ $conn = mysqli_connect("localhost","root","","nmc");
 
 $user_id = $_GET['user_id'];
 
-// 👉 selected user fetch
 $user_data = mysqli_query($conn,"SELECT * FROM register WHERE id='$user_id'");
 $user = mysqli_fetch_assoc($user_data);
 $username = $user['username'];
@@ -17,13 +16,22 @@ if(isset($_POST['submit'])){
 
     $taxes = $_POST['taxes'];
 
-    // 👉 multiple tax → single line
+    
+    $today = date("Y-m-d");
+
+    if($date <= $today){
+        echo "<script>
+                alert('Due Date must be in the future!');
+                window.history.back();
+              </script>";
+        exit();
+    }
+
     $tax_list = implode(", ", $taxes);
 
     mysqli_query($conn,"INSERT INTO taxes(user_id,username,tax_types,amount,due_date,status)
     VALUES('$user_id','$username','$tax_list','$amount','$date','unpaid')");
 
-    // 🔥 ALERT + REDIRECT
     echo "<script>
             alert('Tax Added Successfully');
             window.location='payment_dashboard.php';
@@ -61,12 +69,11 @@ body{ background:#eef2f7; }
 
 <h3 class="text-center mb-4">Add Tax for <?php echo $username; ?></h3>
 
-<form method="POST">
+<form method="POST" onsubmit="return validateDate()">
 
 <input type="hidden" name="user_id" value="<?php echo $user_id; ?>">
 <input type="hidden" name="username" value="<?php echo $username; ?>">
 
-<!-- TAX CHECKBOX -->
 <div class="mb-3">
 <label>Select Taxes</label><br>
 
@@ -76,19 +83,16 @@ body{ background:#eef2f7; }
 <input type="checkbox" name="taxes[]" value="Cleaning Tax"> Cleaning Tax <br>
 <input type="checkbox" name="taxes[]" value="Street Light Maintenance Tax"> Street Light Maintenance Tax <br>
 
-
 </div>
 
-<!-- AMOUNT -->
 <div class="mb-3">
 <label>Amount</label>
 <input type="number" name="amount" class="form-control" required>
 </div>
 
-<!-- DATE -->
 <div class="mb-3">
 <label>Due Date</label>
-<input type="date" name="date" class="form-control" required>
+<input type="date" id="date" name="date" class="form-control" required>
 </div>
 
 <div class="text-center">
@@ -102,6 +106,23 @@ body{ background:#eef2f7; }
 </div>
 </div>
 </div>
+
+
+<script>
+function validateDate(){
+    var selectedDate = document.getElementById("date").value;
+    var today = new Date().toISOString().split('T')[0];
+
+    if(selectedDate <= today){
+        alert("Due Date must be in the future!");
+        return false;
+    }
+    return true;
+}
+
+
+document.getElementById("date").setAttribute("min", new Date().toISOString().split('T')[0]);
+</script>
 
 </body>
 </html>

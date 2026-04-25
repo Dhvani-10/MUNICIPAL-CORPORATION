@@ -1,11 +1,11 @@
 <?php
-// Database Connection
+
 $conn = mysqli_connect("localhost","root","","nmc");
 if(!$conn){
     die("Connection Failed: ".mysqli_connect_error());
 }
 
-// PHPMailer Include
+
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
@@ -13,10 +13,10 @@ require 'email/vendor/PHPMailer/src/PHPMailer.php';
 require 'email/vendor/PHPMailer/src/SMTP.php';
 require 'email/vendor/PHPMailer/src/Exception.php';
 
-$msg = ""; // Message to show success/error
+$msg = ""; 
 
 if(isset($_POST['submit'])){
-    // Input Data
+    
     $fullname = mysqli_real_escape_string($conn,$_POST['fullname']);
     $dob = $_POST['dob'];
     $pob = mysqli_real_escape_string($conn,$_POST['pob']);
@@ -25,22 +25,22 @@ if(isset($_POST['submit'])){
     $email = mysqli_real_escape_string($conn,$_POST['email']);
     $mobile = mysqli_real_escape_string($conn,$_POST['mobile']);
 
-    // Generate Application ID
+    
     $appid = "BC".rand(1000,9999);
 
-    // Insert into Database
+    
     $sql = "INSERT INTO birth_applications(application_id, fullname, dob, pob, father, mother, email, mobile, status) 
             VALUES('$appid','$fullname','$dob','$pob','$father','$mother','$email','$mobile','Pending')";
     
     if(mysqli_query($conn,$sql)){
-        // Send Confirmation Email
+       
         $mail = new PHPMailer(true);
         try {
             $mail->isSMTP();
             $mail->Host = 'smtp.gmail.com';
             $mail->SMTPAuth = true;
-            $mail->Username = 'bodaliyadhvani@gmail.com'; // <-- Replace with your Gmail
-            $mail->Password = 'hpvy thoh rgyg ppre';   // <-- Replace with App Password
+            $mail->Username = 'bodaliyadhvani@gmail.com'; 
+            $mail->Password = 'xaon qrco kplz qzcx';   
             $mail->SMTPSecure = 'tls';
             $mail->Port = 587;
 
@@ -80,7 +80,7 @@ if(isset($_POST['submit'])){
    
   <style>
     body {
-      background: #f4f7f6; /* template light grey */
+      background: #f4f7f6; 
     }
 
     .form-container {
@@ -104,7 +104,7 @@ if(isset($_POST['submit'])){
       content: "";
       width: 60px;
       height: 3px;
-      background: #feb900; /* yellow accent */
+      background: #feb900;
       display: block;
       margin: 10px auto 0;
     }
@@ -154,7 +154,7 @@ if(isset($_POST['submit'])){
 <?php include("header.php"); ?> 
 <main class="main">
 
-  <!-- Page Title -->
+
     <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
       <div class="container position-relative">
         <h1>Birth Certificate</h1>
@@ -165,7 +165,7 @@ if(isset($_POST['submit'])){
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
 <div class="container">
   <div class="form-container">
@@ -178,7 +178,7 @@ if(isset($_POST['submit'])){
 
       <div class="row">
 
-        <!-- Full Name -->
+    
 <div class="col-md-6 mb-3">
   <label class="form-label">Full Name</label>
   <input type="text" name="fullname" class="form-control" 
@@ -188,7 +188,7 @@ if(isset($_POST['submit'])){
          required>
 </div>
 
-<!-- DOB -->
+
 <div class="col-md-6 mb-3">
   <label class="form-label">Date of Birth</label>
   <input type="date" name="dob" class="form-control" 
@@ -196,7 +196,7 @@ if(isset($_POST['submit'])){
          required>
 </div>
 
-<!-- Place of Birth -->
+
 <div class="col-md-6 mb-3">
   <label class="form-label">Place of Birth</label>
   <input type="text" name="pob" class="form-control" 
@@ -206,7 +206,7 @@ if(isset($_POST['submit'])){
          required>
 </div>
 
-<!-- Father's Name -->
+
 <div class="col-md-6 mb-3">
   <label class="form-label">Father's Name</label>
   <input type="text" name="father" class="form-control" 
@@ -216,7 +216,7 @@ if(isset($_POST['submit'])){
          required>
 </div>
 
-<!-- Mother's Name -->
+
 <div class="col-md-6 mb-3">
   <label class="form-label">Mother's Name</label>
   <input type="text" name="mother" class="form-control" 
@@ -226,7 +226,7 @@ if(isset($_POST['submit'])){
          required>
 </div>
 
-<!-- Email -->
+
 <div class="col-md-6 mb-3">
   <label class="form-label">Email</label>
   <input type="email" name="email" class="form-control" 
@@ -234,7 +234,7 @@ if(isset($_POST['submit'])){
          required>
 </div>
 
-<!-- Mobile -->
+
 <div class="col-md-6 mb-3">
   <label class="form-label">Mobile Number</label>
   <input type="tel" name="mobile" class="form-control" 

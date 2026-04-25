@@ -2,7 +2,6 @@
 session_start();
 $conn = mysqli_connect("localhost","root","","nmc");
 
-// LOGIN CHECK
 if(!isset($_SESSION['user_id'])){
     echo "<script>alert('Please Login First'); window.location='login.php';</script>";
     exit();
@@ -10,7 +9,6 @@ if(!isset($_SESSION['user_id'])){
 
 $user_id = $_SESSION['user_id'];
 
-// FETCH TAX DATA
 $res = mysqli_query($conn,"SELECT * FROM taxes WHERE user_id='$user_id' ORDER BY id DESC");
 ?>
 
@@ -24,28 +22,24 @@ $res = mysqli_query($conn,"SELECT * FROM taxes WHERE user_id='$user_id' ORDER BY
 
 <style>
 
-/* ❌ REMOVE UNDERLINE */
+
 a, a:hover {
     text-decoration: none !important;
 }
 
-/* ✅ ONLY BREADCRUMB HOME YELLOW (NOT MENU) */
+
 .breadcrumbs a {
     color: #f4b400 !important;
 }
 
-/* ========================= */
-/* 🎨 CENTER CONTENT DESIGN */
-/* ========================= */
 
-/* Heading */
 h3 {
     font-weight: bold;
     color: #333;
     margin-bottom: 20px;
 }
 
-/* Stylish underline */
+
 h3::after {
     content: "";
     width: 60px;
@@ -55,31 +49,31 @@ h3::after {
     margin: 8px auto;
 }
 
-/* Table */
+
 .table {
     border-radius: 8px;
     overflow: hidden;
 }
 
-/* Table Header */
+
 .table th {
     background-color: #f4b400;
     color: #000;
     text-transform: uppercase;
 }
 
-/* Table Data */
+
 .table td {
     background-color: #f9f9f9;
 }
 
-/* Hover effect */
+
 .table tr:hover td {
     background-color: #fff3cd;
     transition: 0.3s;
 }
 
-/* Button */
+
 .btn-success {
     background-color: #f4b400;
     border: none;
@@ -101,7 +95,7 @@ h3::after {
 
 <main class="main">
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
   <div class="container position-relative">
     <h1>Taxes</h1>

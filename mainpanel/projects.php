@@ -19,9 +19,9 @@ $conn = mysqli_connect("localhost","root","","nmc");
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
-    <!-- Projects Section -->
+    
     <section id="projects" class="projects section">
 
       <div class="container">
@@ -34,7 +34,7 @@ $conn = mysqli_connect("localhost","root","","nmc");
             <li data-filter=".filter-construction">Construction</li>
             <li data-filter=".filter-repairs">Repairs</li>
             <li data-filter=".filter-design">Design</li>
-          </ul><!-- End Portfolio Filters -->
+          </ul>
 
      <div class="row gy-4 isotope-container">
       <?php
@@ -72,7 +72,7 @@ while($row = mysqli_fetch_assoc($result)){
 
       </div>
 
-    </section><!-- /Projects Section -->
+    </section>
         </main>
         <?php include("footer.php"); ?> 
         <?php include("jslink.php"); ?> 

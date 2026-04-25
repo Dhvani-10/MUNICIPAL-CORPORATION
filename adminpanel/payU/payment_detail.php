@@ -20,7 +20,7 @@ JOIN register ON taxes.user_id = register.id
 <?php include("../header.php"); ?>
 <?php include("../sidebar.php"); ?>
 
-<!-- 🔥 BACK BUTTON -->
+
 <div class="mb-3">
     <a href="payment_dashboard.php" class="btn btn-secondary">
         ⬅ Back to Dashboard

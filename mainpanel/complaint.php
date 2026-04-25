@@ -1,5 +1,5 @@
 <?php
-// PHPMailer include
+
 require 'email/vendor/PHPMailer/src/PHPMailer.php';
 require 'email/vendor/PHPMailer/src/SMTP.php';
 require 'email/vendor/PHPMailer/src/Exception.php';
@@ -7,7 +7,7 @@ require 'email/vendor/PHPMailer/src/Exception.php';
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
-// FPDF include
+
 require 'fpdf/fpdf.php';
 
 $conn = mysqli_connect("localhost","root","","nmc");
@@ -23,15 +23,15 @@ if(isset($_POST['submit'])){
     $subject = mysqli_real_escape_string($conn,$_POST['subject']);
     $description = mysqli_real_escape_string($conn,$_POST['description']);
 
-    // ✅ Correct folder path
+    
     $upload_folder = "../adminpanel/uploads/";
 
-    // ✅ Folder auto create
+   
     if(!file_exists($upload_folder)){
         mkdir($upload_folder,0777,true);
     }
 
-    // Image upload
+    
     $image = $_FILES['complaint_image']['name'];
     $temp = $_FILES['complaint_image']['tmp_name'];
 
@@ -39,7 +39,7 @@ if(isset($_POST['submit'])){
         move_uploaded_file($temp, $upload_folder.$image);
     }
 
-    // Insert complaint
+    
     $query = "INSERT INTO complaints 
     (full_name,mobile,email,department_id,location,subject,description,complaint_image) 
     VALUES 
@@ -47,7 +47,7 @@ if(isset($_POST['submit'])){
 
     if(mysqli_query($conn,$query)){
 
-        // Generate PDF
+        
         $pdf = new FPDF();
         $pdf->AddPage();
         $pdf->SetFont('Arial','B',16);
@@ -72,14 +72,14 @@ if(isset($_POST['submit'])){
         $pdf_file = $upload_folder."Complaint_".time().".pdf";
         $pdf->Output('F',$pdf_file);
 
-        // Send Email
+        
         $mail = new PHPMailer(true);
         try {
             $mail->isSMTP();
             $mail->Host = 'smtp.gmail.com';
             $mail->SMTPAuth = true;
             $mail->Username = 'bodaliyadhvani@gmail.com';
-            $mail->Password = 'hpvy thoh rgyg ppre';
+            $mail->Password = 'xaon qrco kplz qzcx';
             $mail->SMTPSecure = 'tls';
             $mail->Port = 587;
 
@@ -138,7 +138,7 @@ if(isset($_POST['submit'])){
 
 <div class="row gy-3">
 
-<!-- FULL NAME -->
+
 <div class="col-md-12">
 <label class="form-label fw-semibold">Full Name</label>
 <input type="text" name="full_name" class="form-control" required
@@ -146,7 +146,7 @@ pattern="[A-Za-z\s]+"
 title="Only letters allowed">
 </div>
 
-<!-- MOBILE -->
+
 <div class="col-md-6">
 <label class="form-label fw-semibold">Mobile Number</label>
 <input type="text" name="mobile" class="form-control" required
@@ -155,13 +155,13 @@ maxlength="10"
 title="Enter exactly 10 digits">
 </div>
 
-<!-- EMAIL -->
+
 <div class="col-md-6">
 <label class="form-label fw-semibold">Email Address</label>
 <input type="email" name="email" class="form-control" required>
 </div>
 
-<!-- DEPARTMENT -->
+
 <div class="col-md-12">
 <label class="form-label fw-semibold">Select Department</label>
 <select name="department_id" class="form-control" required>
@@ -177,7 +177,7 @@ while($d = mysqli_fetch_assoc($dept)){
 </select>
 </div>
 
-<!-- LOCATION -->
+
 <div class="col-md-12">
 <label class="form-label fw-semibold">Location of Issue</label>
 <input type="text" name="location" class="form-control" required
@@ -185,7 +185,7 @@ pattern="[A-Za-z0-9\s,./-]+"
 title="Enter full address (House No, Area, City)">
 </div>
 
-<!-- SUBJECT -->
+
 <div class="col-md-12">
 <label class="form-label fw-semibold">Complaint Subject</label>
 <input type="text" name="subject" class="form-control" required
@@ -193,20 +193,20 @@ pattern="[A-Za-z\s]+"
 title="Only letters allowed">
 </div>
 
-<!-- DESCRIPTION -->
+
 <div class="col-md-12">
 <label class="form-label fw-semibold">Complaint Description</label>
 <textarea name="description" class="form-control" rows="5" required></textarea>
 </div>
 
-<!-- IMAGE -->
+
 <div class="col-md-12">
 <label class="form-label fw-semibold">Upload Image (Optional)</label>
 <input type="file" name="complaint_image" class="form-control"
 accept="image/*">
 </div>
 
-<!-- SUBMIT -->
+
 <div class="col-md-12 text-center mt-4">
 <button type="submit" name="submit" class="btn btn-primary px-5 py-2">
 Submit Complaint

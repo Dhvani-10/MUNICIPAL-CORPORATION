@@ -10,7 +10,7 @@ if(!$conn){
 
 $uploadDir = "../mainpanel/assets/img/projects/";
 
-/* DELETE */
+
 if(isset($_GET['delete'])){
     $id = $_GET['delete'];
 
@@ -19,7 +19,7 @@ if(isset($_GET['delete'])){
     exit();
 }
 
-/* INSERT */
+
 if(isset($_POST['insert'])){
 
     $title = mysqli_real_escape_string($conn,$_POST['title']);
@@ -55,7 +55,6 @@ if(isset($_POST['insert'])){
     exit();
 }
 
-/* UPDATE */
 if(isset($_POST['update'])){
 
     $id=$_POST['id'];
@@ -99,7 +98,7 @@ if(isset($_POST['update'])){
 ?>
 
 <style>
- /* ====== Body ====== */ 
+
  body { 
     background: #eef2f7; 
     font-family: 'Segoe UI', sans-serif; 
@@ -107,7 +106,7 @@ if(isset($_POST['update'])){
     padding: 20px; 
 } 
     
-/* ====== Page Title ====== */ 
+
 
 .page-title { 
     font-size: 24px; 
@@ -116,7 +115,7 @@ if(isset($_POST['update'])){
     margin-bottom: 20px; 
 } 
 
-/* ====== Card Box ====== */ 
+
 
 .card-box { 
     background: #fff; 
@@ -127,7 +126,7 @@ if(isset($_POST['update'])){
     border-left: 5px solid #2563eb; 
 } 
 
-/* ====== Labels ====== */ 
+
 
 label { 
     font-weight: 600; 
@@ -136,7 +135,7 @@ label {
     color: #374151; 
 } 
 
-/* ====== Inputs & Textareas ====== */ 
+
 
 .form-control { 
     width: 100%; 
@@ -154,7 +153,7 @@ label {
     outline: none; 
 } 
         
-/* ====== Buttons ====== */ 
+
 .btn-blue { 
     background: #2563eb; 
     color: #fff; 
@@ -206,7 +205,6 @@ label {
     background: #dc2626; 
 } 
 
-/* ====== Table ====== */ 
 
 .table { 
     width: 100%; 
@@ -317,7 +315,7 @@ required minlength="20" title="Minimum 20 characters"><?php echo $full_desc; ?><
 
 <?php } ?>
 
-<!-- ✅ THIS WAS MISSING (NOW ADDED) -->
+
 <table class="table">
 <thead>
 <tr>

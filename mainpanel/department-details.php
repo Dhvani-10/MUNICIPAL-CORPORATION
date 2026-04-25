@@ -34,7 +34,7 @@ if(isset($_GET['slug'])){
 
 <main class="main">
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/page-title-bg.jpg);">
   <div class="container position-relative">
     <h1><?php echo $row['dept_name']; ?></h1>
@@ -50,7 +50,7 @@ if(isset($_GET['slug'])){
 <div class="container">
 <div class="row">
 
-<!-- LEFT SIDE CONTENT -->
+
 <div class="col-lg-8">
 
 <section id="blog-details" class="blog-details section">
@@ -129,7 +129,7 @@ if(isset($_GET['slug'])){
   </form>
 </div>
 
-<!-- Categories Widget -->
+
 <div class="categories-widget widget-item">
   <h3 class="widget-title">Departments</h3>
   <ul class="mt-3">

@@ -8,7 +8,6 @@
 
     <main class="main">
 
-    <!-- Page Title -->
     <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
       <div class="container position-relative">
         <h1>News</h1>
@@ -19,7 +18,7 @@
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
 <section id="news" class="recent-blog-posts section">
 
@@ -61,7 +60,7 @@
               <?php echo $row['heading']; ?>
             </h3>
 
-            <!-- Scrollable Details Box -->
+           
             <p style="max-height:150px; overflow-y:auto;">
               <?php echo nl2br($row['details']); ?>
             </p>

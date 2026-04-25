@@ -1,7 +1,7 @@
 <?php
 $conn = mysqli_connect("localhost","root","","nmc");
 
-// PHPMailer
+
 require '../mainpanel/email/vendor/PHPMailer/src/PHPMailer.php';
 require '../mainpanel/email/vendor/PHPMailer/src/SMTP.php';
 require '../mainpanel/email/vendor/PHPMailer/src/Exception.php';
@@ -9,12 +9,10 @@ require '../mainpanel/email/vendor/PHPMailer/src/Exception.php';
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
-// FPDF
+
 require '../mainpanel/fpdf/fpdf.php';
 
-/* =======================
-   STATUS UPDATE
-======================= */
+
 
 if(isset($_GET['action']) && isset($_GET['id'])){
 
@@ -28,15 +26,13 @@ if(isset($_GET['action']) && isset($_GET['id'])){
         $status = "Rejected";
     }
 
-    // GET DATA
+   
     $data = mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM birth_applications WHERE id='$id'"));
 
-    // UPDATE STATUS
+    
     mysqli_query($conn,"UPDATE birth_applications SET status='$status' WHERE id='$id'");
 
-    // =========================
-    // ✅ ONLY IF APPROVED
-    // =========================
+    
     if($status == "Approved"){
 
         $fullname = $data['fullname'];
@@ -47,11 +43,11 @@ if(isset($_GET['action']) && isset($_GET['id'])){
         $email = $data['email'];
         $appid = $data['application_id'];
 
-        // ===== PDF =====
+        
         $pdf = new FPDF();
         $pdf->AddPage();
 
-        // Border
+     
         $pdf->Rect(5,5,200,287);
 
         $pdf->SetFont('Arial','B',18);
@@ -93,7 +89,7 @@ if(isset($_GET['action']) && isset($_GET['id'])){
         $pdf->Ln(20);
         $pdf->Cell(0,10,'Authorized Signature',0,1,'R');
 
-        // Save PDF
+        
         $folder = "../admin_panel/uploads/";
         if(!file_exists($folder)){
             mkdir($folder,0777,true);
@@ -102,7 +98,7 @@ if(isset($_GET['action']) && isset($_GET['id'])){
         $pdf_file = $folder."Birth_".$appid.".pdf";
         $pdf->Output('F',$pdf_file);
 
-        // ===== EMAIL =====
+        
         $mail = new PHPMailer(true);
 
         try{
@@ -110,7 +106,7 @@ if(isset($_GET['action']) && isset($_GET['id'])){
             $mail->Host = 'smtp.gmail.com';
             $mail->SMTPAuth = true;
             $mail->Username = 'bodaliyadhvani@gmail.com';
-            $mail->Password = 'hpvy thoh rgyg ppre';
+            $mail->Password = 'xaon qrco kplz qzcx';
             $mail->SMTPSecure = 'tls';
             $mail->Port = 587;
 
@@ -125,7 +121,7 @@ if(isset($_GET['action']) && isset($_GET['id'])){
             $mail->send();
 
         }catch(Exception $e){
-            // ignore error
+           
         }
     }
 
@@ -133,9 +129,7 @@ if(isset($_GET['action']) && isset($_GET['id'])){
     exit();
 }
 
-/* =======================
-   FETCH DATA
-======================= */
+
 
 $query = mysqli_query($conn,"SELECT * FROM birth_applications ORDER BY id DESC");
 ?>

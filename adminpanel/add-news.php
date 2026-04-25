@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-// Database Connection
+
 $conn = mysqli_connect("localhost", "root", "", "nmc");
 if (!$conn) {
     die("Connection Failed: " . mysqli_connect_error());
@@ -10,7 +10,7 @@ if (!$conn) {
 $messageType = "";
 $messageText = "";
 
-/* DELETE */
+
 if(isset($_GET['delete'])){
     $id = intval($_GET['delete']);
     mysqli_query($conn, "DELETE FROM news WHERE newsid=$id");
@@ -18,7 +18,7 @@ if(isset($_GET['delete'])){
     exit();
 }
 
-/* INSERT */
+
 if (isset($_POST['submit'])) {
 
     $newsdate = $_POST['newsdate'];
@@ -39,7 +39,7 @@ if (isset($_POST['submit'])) {
     $stmt->close();
 }
 
-/* UPDATE */
+
 if(isset($_POST['update'])){
     $id       = intval($_POST['newsid']);
     $newsdate = $_POST['newsdate'];
@@ -58,7 +58,7 @@ if(isset($_POST['update'])){
     exit();
 }
 
-/* MESSAGE */
+
 if(isset($_GET['msg'])){
     if($_GET['msg']=="deleted"){
         $messageType = "success";
@@ -74,7 +74,7 @@ if(isset($_GET['msg'])){
     }
 }
 
-/* EDIT */
+
 $editData = null;
 if(isset($_GET['edit'])){
     $id = intval($_GET['edit']);
@@ -82,7 +82,7 @@ if(isset($_GET['edit'])){
     $editData = mysqli_fetch_assoc($resultEdit);
 }
 
-/* SECTION */
+
 $section = isset($_GET['section']) ? $_GET['section'] : "create";
 if(isset($_GET['edit']) || isset($_GET['msg'])){
     $section = "manage";
@@ -97,7 +97,7 @@ if(isset($_GET['edit']) || isset($_GET['msg'])){
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
 <style>
-/* ONLY NEWS PAGE FIX */
+
 
 .main-wrapper {
     margin-left: 240px;
@@ -269,7 +269,7 @@ Swal.fire({
 </script>
 <?php } ?>
 
-<!-- 🔥 DATE VALIDATION -->
+
 <script>
 document.addEventListener("DOMContentLoaded", function(){
 

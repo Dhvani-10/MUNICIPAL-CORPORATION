@@ -104,7 +104,7 @@ textarea{
     flex:1;
 }
 
-/* 🔥 CUSTOM POPUP */
+
 .error-popup {
     position: absolute;
     background: #fff8e1;
@@ -137,7 +137,7 @@ textarea{
 
 <form method="POST" enctype="multipart/form-data" id="deptForm">
 
-<!-- SAME FIELDS (NO CHANGE) -->
+
 <div class="form-group">
 <label>Department Name</label>
 <input type="text" name="dept_name" required minlength="5" maxlength="100" pattern="[A-Za-z ]+">
@@ -209,7 +209,7 @@ textarea{
 </form>
 </div>
 
-<!-- 🔥 FINAL WORKING JS -->
+
 <script>
 document.getElementById("deptForm").addEventListener("submit", function(e){
 

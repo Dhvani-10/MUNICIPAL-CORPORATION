@@ -9,7 +9,7 @@ if(!$conn){
 $messageType="";
 $messageText="";
 
-/* ================= DELETE (Public Only) ================= */
+
 if(isset($_GET['delete'])){
     $id = intval($_GET['delete']);
 
@@ -23,7 +23,7 @@ if(isset($_GET['delete'])){
     }
 }
 
-/* ================= UPDATE (Public Only) ================= */
+
 if(isset($_POST['update'])){
     $id       = intval($_POST['newsid']);
     $newsdate = $_POST['newsdate'];
@@ -41,7 +41,7 @@ if(isset($_POST['update'])){
     exit();
 }
 
-/* ================= MESSAGE ================= */
+
 if(isset($_GET['msg'])){
     if($_GET['msg']=="deleted"){
         $messageType="success";
@@ -53,7 +53,7 @@ if(isset($_GET['msg'])){
     }
 }
 
-/* ================= EDIT FETCH ================= */
+
 $editData=null;
 if(isset($_GET['edit'])){
     $id=intval($_GET['edit']);
@@ -61,7 +61,7 @@ if(isset($_GET['edit'])){
     $editData=mysqli_fetch_assoc($result);
 }
 
-/* ================= TYPE CHECK ================= */
+
 $type = isset($_GET['type']) ? $_GET['type'] : 'public';
 ?>
 
@@ -80,7 +80,7 @@ body{
     margin:0;
 }
 
-/* CENTER FIX */
+
 .main-content{
     margin-left:230px;
     padding:40px 0;
@@ -88,7 +88,7 @@ body{
     justify-content:center;
 }
 
-/* MAIN BOX */
+
 .box{
     width:75%;
     max-width:1100px;
@@ -98,7 +98,7 @@ body{
     box-shadow:0 0 20px rgba(0,0,0,0.08);
 }
 
-/* FORM */
+
 form{
     margin-top:25px;
 }
@@ -126,7 +126,7 @@ form button:hover{
     background:#219150;
 }
 
-/* TABLE */
+
 table{
     width:100%;
     border-collapse:collapse;

@@ -4,7 +4,7 @@ if(!$conn){
     die("Connection Failed: ".mysqli_connect_error());
 }
 
-/* ---- FETCH ONLY APPROVED USERS ---- */
+
 
 $query = "SELECT p.*, e.title 
           FROM event_participants p
@@ -72,7 +72,7 @@ table tr:hover{
     background:#f9fafb;
 }
 
-/* Approved Badge */
+
 
 .badge-approved{
     background:#166534;
@@ -83,7 +83,7 @@ table tr:hover{
     font-weight:600;
 }
 
-/* No Data */
+
 
 .no-data{
     text-align:center;

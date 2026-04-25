@@ -204,16 +204,16 @@ Create Event
 </div>
 
 <script>
-// 🔥 FUTURE DATE ONLY
+
 let today = new Date().toISOString().split("T")[0];
 document.getElementById("event_date").setAttribute("min", today);
 
-// 🔥 FORCE BROWSER VALIDATION (YELLOW POPUP)
+
 document.getElementById("eventForm").addEventListener("submit", function(e) {
 
     if (!this.checkValidity()) {
         e.preventDefault();
-        this.reportValidity(); // 👈 यही yellow popup दिखाएगा
+        this.reportValidity();
     }
 
 });

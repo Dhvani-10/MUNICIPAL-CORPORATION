@@ -7,7 +7,7 @@
         <main class="main">
 
       
-  <!-- Page Title -->
+
     <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
       <div class="container position-relative">
         <h1>About</h1>
@@ -18,9 +18,9 @@
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
-             <!-- About Section -->
+             
    <section id="about" class="about section">
 
   <div class="container">
@@ -64,22 +64,22 @@
 
   </div>
 
-</section><!-- /About Section -->
+</section>
 
-  <!-- Stats Counter Section -->
+
 <section id="stats-counter" class="stats-counter section">
 
-  <!-- Section Title -->
+  
   <div class="container section-title" data-aos="fade-up">
     <h2>Navsari Municipal Corporation – Key Statistics</h2>
     <p>Serving the citizens with dedication, transparency and continuous urban development.</p>
-  </div><!-- End Section Title -->
+  </div>
 
   <div class="container" data-aos="fade-up" data-aos-delay="100">
 
     <div class="row gy-4">
 
-      <!-- Total Population -->
+      
       <div class="col-lg-3 col-md-6">
         <div class="stats-item d-flex align-items-center w-100 h-100">
           <i class="bi bi-people color-blue flex-shrink-0"></i>
@@ -90,7 +90,7 @@
         </div>
       </div>
 
-      <!-- Registered Properties -->
+      
       <div class="col-lg-3 col-md-6">
         <div class="stats-item d-flex align-items-center w-100 h-100">
           <i class="bi bi-building color-orange flex-shrink-0"></i>
@@ -101,7 +101,7 @@
         </div>
       </div>
 
-      <!-- Water Resources (UPDATED HERE) -->
+      
       <div class="col-lg-3 col-md-6">
         <div class="stats-item d-flex align-items-center w-100 h-100">
           <i class="bi bi-water color-green flex-shrink-0"></i>
@@ -112,7 +112,7 @@
         </div>
       </div>
 
-      <!-- Total Wards -->
+      
       <div class="col-lg-3 col-md-6">
         <div class="stats-item d-flex align-items-center w-100 h-100">
           <i class="bi bi-map color-pink flex-shrink-0"></i>
@@ -127,9 +127,9 @@
 
   </div>
 
-</section><!-- /Stats Counter Section -->
+</section>
 
-    <!-- Alt Services Section -->
+    
 <section id="alt-services" class="alt-services section">
 
   <div class="container">
@@ -157,7 +157,7 @@
               enterprises in steel, textiles, and hydroelectric power, setting new standards for business excellence.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="400">
           <i class="bi bi-mortarboard flex-shrink-0"></i>
@@ -168,7 +168,7 @@
               establishment of prestigious institutions that continue to shape India’s future.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="500">
           <i class="bi bi-globe flex-shrink-0"></i>
@@ -179,7 +179,7 @@
               making the Tata name synonymous with trust, integrity, and innovation.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="600">
           <i class="bi bi-star flex-shrink-0"></i>
@@ -190,16 +190,16 @@
               celebrating his legacy as a symbol of inspiration, leadership, and national progress.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
       </div>
     </div>
 
   </div>
 
-</section><!-- /Alt Services Section -->
+</section>
 
-    <!-- Alt Services 2 Section -->
+    
 <section id="alt-services-2" class="alt-services-2 section">
 
   <div class="container">
@@ -226,7 +226,7 @@
                 which is central to Zoroastrian religious practices.
               </p>
             </div>
-          </div><!-- End Icon Box -->
+          </div>
 
           <div class="col-lg-6 icon-box d-flex">
             <i class="bi bi-bank flex-shrink-0"></i>
@@ -237,7 +237,7 @@
                 making this Agiary an important religious landmark.
               </p>
             </div>
-          </div><!-- End Icon Box -->
+          </div>
 
           <div class="col-lg-6 icon-box d-flex">
             <i class="bi bi-building flex-shrink-0"></i>
@@ -248,7 +248,7 @@
                 preserving cultural values and religious sanctity.
               </p>
             </div>
-          </div><!-- End Icon Box -->
+          </div>
 
           <div class="col-lg-6 icon-box d-flex">
             <i class="bi bi-stars flex-shrink-0"></i>
@@ -259,7 +259,7 @@
                 rich multicultural and historical legacy.
               </p>
             </div>
-          </div><!-- End Icon Box -->
+          </div>
 
         </div>
 
@@ -273,7 +273,7 @@
 
   </div>
 
-</section><!-- /Alt Services 2 Section -->
+</section>
 
 
    <section id="alt-services" class="alt-services section">
@@ -303,8 +303,7 @@
               making it an important center for scholars and researchers.
             </p>
           </div>
-        </div><!-- End Icon Box -->
-
+        </div>
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="400">
           <i class="bi bi-journal-richtext flex-shrink-0"></i>
           <div>
@@ -314,7 +313,7 @@
               texts and historical documents of the Parsi community.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="500">
           <i class="bi bi-mortarboard flex-shrink-0"></i>
@@ -325,7 +324,7 @@
               making Navsari an important center of intellectual heritage.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="600">
           <i class="bi bi-stars flex-shrink-0"></i>
@@ -336,7 +335,7 @@
               to education, culture, and preservation of historical knowledge.
             </p>
           </div>
-        </div><!-- End Icon Box -->
+        </div>
 
       </div>
     </div>
@@ -345,14 +344,14 @@
 
 </section>
 
-   <!-- Testimonials Section -->
+   
 <section id="testimonials" class="testimonials section">
 
-  <!-- Section Title -->
+ 
   <div class="container section-title" data-aos="fade-up">
     <h2>Citizen Reviews</h2>
     <p>What citizens say about Navsari Municipal Corporation services and development initiatives</p>
-  </div><!-- End Section Title -->
+  </div>
 
   <div class="container" data-aos="fade-up" data-aos-delay="100">
 
@@ -384,7 +383,7 @@
       </script>
       <div class="swiper-wrapper">
 
-        <!-- Review 1 -->
+       
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -406,7 +405,7 @@
           </div>
         </div>
 
-        <!-- Review 2 -->
+       
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -428,7 +427,7 @@
           </div>
         </div>
 
-        <!-- Review 3 -->
+      
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -450,7 +449,7 @@
           </div>
         </div>
 
-        <!-- Review 4 -->
+        
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -472,7 +471,7 @@
           </div>
         </div>
 
-        <!-- Review 5 -->
+        
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">

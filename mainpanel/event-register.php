@@ -30,7 +30,7 @@ if($eventDate < $today){
 
 if(isset($_POST['register'])){
 
-    // 🔥 AGAIN CHECK (security purpose)
+    
     if($eventDate < $today){
         echo "<script>
                 alert('Sorry, registration is already closed!');
@@ -69,7 +69,7 @@ if(isset($_POST['register'])){
 
 <main class="main">
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
   <div class="container position-relative">
     <h1>Event Registration</h1>

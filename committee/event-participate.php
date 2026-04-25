@@ -4,7 +4,7 @@ if(!$conn){
     die("Connection Failed: ".mysqli_connect_error());
 }
 
-/* ---------- STATUS UPDATE ---------- */
+
 if(isset($_GET['approve'])){
     $id = intval($_GET['approve']);
     mysqli_query($conn,"UPDATE event_participants SET status='Approved' WHERE id=$id");
@@ -19,7 +19,7 @@ if(isset($_GET['reject'])){
     exit();
 }
 
-/* ---------- FETCH DATA ---------- */
+
 $query = "SELECT p.*, e.title 
           FROM event_participants p
           JOIN events e ON p.event_id = e.id
@@ -85,7 +85,7 @@ table tr:hover{
     background:#f9fafb;
 }
 
-/* Status Badge - Dark Professional */
+
 
 .badge{
     padding:6px 12px;
@@ -95,25 +95,25 @@ table tr:hover{
     letter-spacing:0.5px;
 }
 
-/* Pending */
+
 .badge-pending{
     background:#facc15;
     color:#1f2937;
 }
 
-/* Approved - Medium Dark Green */
+
 .badge-approved{
     background:#15803d;
     color:#ffffff;
 }
 
-/* Rejected - Medium Dark Red */
+
 .badge-rejected{
     background:#b91c1c;
     color:#ffffff;
 }
 
-/* Buttons */
+
 
 .btn{
     padding:6px 12px;

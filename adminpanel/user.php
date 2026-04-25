@@ -5,7 +5,7 @@ if(!$conn){
     die("Database Connection Failed");
 }
 
-/* DELETE USER */
+
 if(isset($_GET['delete'])){
     $id = intval($_GET['delete']);
 
@@ -18,7 +18,7 @@ if(isset($_GET['delete'])){
     }
 }
 
-/* BLOCK USER */
+
 if(isset($_GET['block'])){
     $id = intval($_GET['block']);
 
@@ -31,7 +31,7 @@ if(isset($_GET['block'])){
     }
 }
 
-/* UNBLOCK USER */
+
 if(isset($_GET['unblock'])){
     $id = intval($_GET['unblock']);
 

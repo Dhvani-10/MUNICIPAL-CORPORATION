@@ -6,7 +6,6 @@ if(!$conn){
 }
 
 $error = "";
-$success = "";
 
 if(isset($_POST['submit'])){
 
@@ -17,10 +16,11 @@ if(isset($_POST['submit'])){
     $contact  = $_POST['contact'];
     $email    = $_POST['email'];
     $address  = trim($_POST['address']);
+    $aadhaar  = $_POST['aadhaar'];
 
     $today = date("Y-m-d");
 
-    if(empty($regdate) || empty($fullname) || empty($username) || empty($password) || empty($contact) || empty($email) || empty($address)){
+    if(empty($regdate) || empty($fullname) || empty($username) || empty($password) || empty($contact) || empty($email) || empty($address) || empty($aadhaar)){
         $error = "All fields are required!";
     }
     elseif($regdate != $today){
@@ -41,14 +41,18 @@ if(isset($_POST['submit'])){
     elseif(!filter_var($email, FILTER_VALIDATE_EMAIL)){
         $error = "Invalid email format!";
     }
+    
+    elseif(!preg_match("/^[0-9]{4}-[0-9]{4}-[0-9]{4}$/",$aadhaar)){
+        $error = "Aadhaar format must be 1234-5678-9012!";
+    }
     else{
 
         $hashed_password = password_hash($password, PASSWORD_DEFAULT);
 
         $query = "INSERT INTO register 
-                  (regdate, fullname, username, password , contact, email, address)
+                  (regdate, fullname, username, password , contact, email, address, aadhaar)
                   VALUES 
-                  ('$regdate','$fullname','$username','$hashed_password','$contact','$email','$address')";
+                  ('$regdate','$fullname','$username','$hashed_password','$contact','$email','$address','$aadhaar')";
 
         if(mysqli_query($conn,$query)){
             echo "<script>
@@ -62,6 +66,7 @@ if(isset($_POST['submit'])){
     }
 }
 ?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -94,7 +99,9 @@ if(isset($_POST['submit'])){
 
 <div class="card shadow p-4">
 
-<!-- ❌ ALERT REMOVED (no popup now) -->
+<?php if($error != ""){ ?>
+<div class="alert alert-danger"><?php echo $error; ?></div>
+<?php } ?>
 
 <form method="post">
 
@@ -113,13 +120,10 @@ min="<?php echo date('Y-m-d'); ?>"
 max="<?php echo date('Y-m-d'); ?>" required>
 </div>
 
-<!-- ✅ FULL NAME VALIDATION FIX -->
 <div class="form-group">
-    <label>Full Name</label>
-    <input type="text" name="fullname" class="form-control"
-    pattern="[A-Za-z ]+"
-    title="Only alphabets allowed"
-    required>
+<label>Full Name</label>
+<input type="text" name="fullname" class="form-control"
+pattern="[A-Za-z ]+" required>
 </div>
 
 <div class="col-md-6 mb-3">
@@ -146,6 +150,11 @@ pattern="[0-9]{10}" maxlength="10" required>
 </div>
 
 <div class="col-md-6 mb-3">
+<label class="form-label">Aadhaar Number</label>
+<input type="text" name="aadhaar" id="aadhaar" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
 <label class="form-label">Address</label>
 <textarea name="address" class="form-control" rows="2" required></textarea>
 </div>
@@ -153,13 +162,8 @@ pattern="[0-9]{10}" maxlength="10" required>
 </div>
 
 <div class="text-center mt-3">
-<button type="submit" name="submit" class="btn btn-primary px-4">
-Submit
-</button>
-
-<button type="reset" class="btn btn-secondary px-4">
-Clear
-</button>
+<button type="submit" name="submit" class="btn btn-primary px-4">Submit</button>
+<button type="reset" class="btn btn-secondary px-4">Clear</button>
 </div>
 
 </form>
@@ -175,6 +179,24 @@ Clear
 
 <?php include("footer.php"); ?>
 <?php include("jslink.php"); ?>
+
+<script>
+document.getElementById("aadhaar").addEventListener("input", function(e){
+
+    let value = e.target.value;
+
+    // Remove non-digits
+    value = value.replace(/\D/g, '');
+
+    // Limit 12 digits
+    value = value.substring(0,12);
+
+    // Add hyphen after 4 digits
+    value = value.replace(/(\d{4})(?=\d)/g, "$1-");
+
+    e.target.value = value;
+});
+</script>
 
 </body>
 </html>

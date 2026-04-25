@@ -2,7 +2,6 @@
 $conn = mysqli_connect("localhost","root","","nmc");
 if(!$conn){ die("Connection Failed: ".mysqli_connect_error()); }
 
-// Fetch all ACTIVE members
 $members = mysqli_query($conn,"SELECT * FROM committee_members WHERE status='Active' ORDER BY FIELD(designation,'Municipal Commissioner','Mayor','Deputy Mayor','Standing Committee Chairperson')");
 ?>
 
@@ -14,13 +13,13 @@ $members = mysqli_query($conn,"SELECT * FROM committee_members WHERE status='Act
 <style>
 body{
     font-family: Arial, sans-serif;
-    background:#ffffff; /* plain white background */
+    background:#ffffff; 
     margin:0;
     padding:0;
     color:#333;
 }
 
-/* Page Title */
+
 h2{
     text-align:center;
     margin:30px 0;
@@ -28,7 +27,7 @@ h2{
     font-weight:600;
 }
 
-/* Cards Container */
+
 .cards-container{
     display:flex;
     flex-wrap:wrap;
@@ -37,9 +36,9 @@ h2{
     padding:20px;
 }
 
-/* Individual Card */
+
 .card{
-    background:#f9f9f9; /* subtle light gray for cards */
+    background:#f9f9f9; /
     border-radius:10px;
     width:300px;
     padding:20px;
@@ -70,12 +69,12 @@ h2{
     color:#333;
 }
 
-/* Optional small badge for designation (very subtle) */
+
 .badge{
     display:inline-block;
     padding:4px 10px;
     border-radius:5px;
-    background:#e0e0e0; /* light gray badge */
+    background:#e0e0e0; 
     color:#333;
     font-size:12px;
     margin-bottom:8px;
@@ -87,7 +86,7 @@ h2{
 
 <?php include("header.php"); ?>
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
   <div class="container position-relative">
     <h1>Committee Members</h1>
@@ -98,7 +97,7 @@ h2{
       </ol>
     </nav>
   </div>
-</div><!-- End Page Title -->
+</div>
 
 <h2>Navsari Municipal Corporation - Committee Members</h2>
 

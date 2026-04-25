@@ -8,7 +8,7 @@ if(!$conn){
 $error = "";
 $success = "";
 
-// Form Submit
+
 if(isset($_POST['submit'])){
     $name = trim($_POST['name']);
     $email = $_POST['email'];
@@ -55,7 +55,7 @@ if(isset($_POST['submit'])){
       </ol>
     </nav>
   </div>
-</div><!-- End Page Title -->
+</div>
 
 <section class="section">
   <div class="container">

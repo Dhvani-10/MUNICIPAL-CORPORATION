@@ -16,7 +16,6 @@ $data = mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM projects WHERE id='
 
 <main class="main">
 
-<!-- Page Title -->
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
   <div class="container position-relative">
     <h1><?php echo $data['title']; ?></h1>
@@ -28,10 +27,9 @@ $data = mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM projects WHERE id='
     </nav>
   </div>
 </div>
-<!-- End Page Title -->
 
 
-<!-- Project Details Section -->
+
 <section id="project-details" class="project-details section">
 
   <div class="container" data-aos="fade-up">
@@ -87,7 +85,7 @@ $data = mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM projects WHERE id='
 
     <div class="row justify-content-between gy-4 mt-4">
 
-      <!-- Left Side Description -->
+      
       <div class="col-lg-8" data-aos="fade-up">
         <div class="portfolio-description">
           <h2><?php echo $data['title']; ?></h2>
@@ -100,7 +98,7 @@ $data = mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM projects WHERE id='
       </div>
 
 
-      <!-- Right Side Info -->
+     
       <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
         <div class="portfolio-info">
           <h3>Project information</h3>

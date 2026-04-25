@@ -19,7 +19,7 @@ $result = mysqli_query($conn,"SELECT * FROM schemes ORDER BY id DESC");
 
 <main class="main">
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
   <div class="container position-relative">
     <h1>Schemes</h1>
@@ -32,7 +32,7 @@ $result = mysqli_query($conn,"SELECT * FROM schemes ORDER BY id DESC");
   </div>
 </div>
 
-<!-- Schemes Section -->
+
 <section class="section">
   <div class="container">
 
@@ -48,22 +48,21 @@ if(mysqli_num_rows($result) > 0){
 while($row = mysqli_fetch_assoc($result)){
 ?>
 
-<!-- SINGLE SCHEME CARD -->
 <div class="col-lg-4 col-md-6">
   <div class="post-item position-relative h-100 d-flex flex-column" 
        style="border:1px solid #ddd; padding:20px; border-radius:10px; background:white;">
 
-      <!-- Title -->
+      
       <h3 class="post-title">
         <?php echo $row['title']; ?>
       </h3>
 
-      <!-- Description -->
+      
       <p style="margin-top:10px;">
         <?php echo $row['description']; ?>
       </p>
 
-      <!-- Button -->
+     
       <a href="<?php echo $row['link']; ?>" target="_blank" 
          style="margin-top:auto; background:#007bff; color:white; padding:8px 15px; border-radius:5px; text-decoration:none; text-align:center;">
          View Scheme

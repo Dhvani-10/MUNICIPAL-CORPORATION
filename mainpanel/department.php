@@ -6,7 +6,7 @@ if(!$conn){
     die("Connection Failed: " . mysqli_connect_error());
 }
 
-// Fetch Departments
+
 $query = "SELECT * FROM departments WHERE status='Active' ORDER BY id DESC";
 $result = mysqli_query($conn, $query);
 ?>
@@ -23,7 +23,7 @@ $result = mysqli_query($conn, $query);
 
 <main class="main">
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
   <div class="container position-relative">
     <h1>Departments</h1>
@@ -36,7 +36,7 @@ $result = mysqli_query($conn, $query);
   </div>
 </div>
 
-<!-- Department Section -->
+
 <section class="blog-posts section">
   <div class="container">
     <div class="row gy-4">

@@ -7,7 +7,7 @@
 
     <main class="main">
 
-    <!-- Page Title -->
+   
     <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
       <div class="container position-relative">
         <h1>Services</h1>
@@ -18,21 +18,21 @@
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
-    <!-- Services Section -->
+    
     <section id="services" class="services section light-background">
 
-      <!-- Section Title -->
+      
       <div class="container section-title" data-aos="fade-up">
         <h2>Our Services</h2>
         <p>Providing a range of municipal services to the residents of Navsari for a clean, safe, and well-maintained city.</p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container">
   <div class="row gy-4">
 
-   <!-- Service 1: Birth Certificate -->
+   
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="service-item position-relative">
               <div class="icon">
@@ -47,7 +47,7 @@
             </div>
           </div>
 
-    <!-- Service 2 -->
+   
     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
       <div class="service-item position-relative">
         <div class="icon">
@@ -61,7 +61,7 @@
       </div>
     </div>
 
-    <!-- Service 3 -->
+    
 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
   <div class="service-item position-relative">
     <div class="icon">
@@ -75,7 +75,7 @@
   </div>
 </div>
 
-    <!-- Service 2: Non-Criminal Certificate -->
+    
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="service-item position-relative">
               <div class="icon">
@@ -89,7 +89,7 @@
             </div>
           </div>
 
-    <!-- Service 5 -->
+ 
     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
       <div class="service-item position-relative">
         <div class="icon">
@@ -119,9 +119,9 @@
 
   </div>
 </div>
-</section><!-- /Services Section -->
+</section>
 
-    <!-- Features Cards Section -->
+  
     <section id="features-cards" class="features-cards section">
       <div class="container">
         <div class="row gy-4">
@@ -167,9 +167,9 @@
 
         </div>
       </div>
-    </section><!-- /Features Cards Section -->
+    </section>
 
-    <!-- Alt Services 2 Section -->
+   
 <section id="alt-services-2" class="alt-services-2 section">
 
   <div class="container">
@@ -226,9 +226,9 @@
 
   </div>
 
-</section> <!--/ Alt Services 2 Section -->
+</section> 
 
-<!-- Testimonials Section -->
+
 <section id="testimonials" class="testimonials section">
 
   <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -267,7 +267,7 @@
 
       <div class="swiper-wrapper">
 
-        <!-- Testimonial 1 -->
+      
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -286,7 +286,7 @@
           </div>
         </div>
 
-        <!-- Testimonial 2 -->
+       
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -305,7 +305,7 @@
           </div>
         </div>
 
-        <!-- Testimonial 3 -->
+     
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -324,7 +324,7 @@
           </div>
         </div>
 
-        <!-- Testimonial 4 -->
+        
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -343,7 +343,7 @@
           </div>
         </div>
 
-        <!-- Testimonial 5 -->
+      
         <div class="swiper-slide">
           <div class="testimonial-wrap">
             <div class="testimonial-item">
@@ -371,7 +371,6 @@
   </div>
 
 </section>
-<!-- /Testimonials Section -->
     
 
     <?php include("footer.php"); ?>

@@ -2,7 +2,7 @@
 $conn = mysqli_connect("localhost","root","","nmc");
 if(!$conn){ die("Connection Failed: ".mysqli_connect_error()); }
 
-// Initialize variables for edit
+
 $edit_id = 0;
 $edit_name = '';
 $edit_designation = '';
@@ -11,7 +11,7 @@ $edit_role_description = '';
 $edit_status = '';
 $msg = '';
 
-// Add / Update member
+
 if(isset($_POST['submit'])){
     $name = mysqli_real_escape_string($conn,$_POST['name']);
     $designation = mysqli_real_escape_string($conn,$_POST['designation']);
@@ -37,7 +37,7 @@ if(isset($_POST['submit'])){
     }
 }
 
-// Delete member
+
 if(isset($_GET['delete'])){
     $id = intval($_GET['delete']);
     mysqli_query($conn,"DELETE FROM committee_members WHERE id='$id'");
@@ -45,7 +45,7 @@ if(isset($_GET['delete'])){
     exit();
 }
 
-// Edit member request
+
 if(isset($_GET['edit'])){
     $edit_id = intval($_GET['edit']);
     $res = mysqli_query($conn,"SELECT * FROM committee_members WHERE id='$edit_id'");
@@ -59,7 +59,7 @@ if(isset($_GET['edit'])){
     }
 }
 
-// Fetch all members
+
 $members = mysqli_query($conn,"SELECT * FROM committee_members ORDER BY id DESC");
 ?>
 
@@ -80,7 +80,6 @@ h2{
     color:#333;
 }
 
-/* Form Styling */
 .form-container{
     width:60%;
     max-width:700px;
@@ -133,7 +132,7 @@ h2{
     font-weight:bold;
 }
 
-/* Table Styling */
+
 .table-container{
     width:90%;
     margin:30px auto;
@@ -193,7 +192,7 @@ table th{
 
 <?php if(!empty($msg)){ echo "<div class='msg'>$msg</div>"; } ?>
 
-<!-- Add / Edit Member Form -->
+
 <div class="form-container">
     <form method="post">
         <input type="hidden" name="edit_id" value="<?php echo $edit_id; ?>">
@@ -229,7 +228,7 @@ table th{
     </form>
 </div>
 
-<!-- Members Table -->
+
 <div class="table-container">
     <table>
         <tr>

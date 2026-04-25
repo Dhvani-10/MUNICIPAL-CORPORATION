@@ -19,7 +19,7 @@ if(isset($_POST['login'])){
     }
     else{
 
-        // ✅ ADMIN LOGIN (STATIC)
+        
         if($role == "admin"){
             if($username == "admin" && $password == "admin123"){
                 $_SESSION['admin'] = $username;
@@ -34,7 +34,7 @@ if(isset($_POST['login'])){
             }
         }
 
-        // ✅ COMMITTEE LOGIN (STATIC)
+        
         else if($role == "committee"){
             if($username == "committee" && $password == "committee123"){
                 $_SESSION['committee'] = $username;
@@ -49,7 +49,7 @@ if(isset($_POST['login'])){
             }
         }
 
-        // ✅ USER LOGIN (DATABASE)
+        
         else if($role == "user"){
 
             $stmt = $conn->prepare("SELECT * FROM register WHERE username=?");
@@ -131,7 +131,7 @@ if(isset($_POST['login'])){
 
           <form method="post">
 
-            <!-- ✅ ROLE DROPDOWN (ADDED) -->
+            
             <div class="mb-3">
               <label class="form-label">Login As</label>
               <select name="role" class="form-control" required>
@@ -142,19 +142,19 @@ if(isset($_POST['login'])){
               </select>
             </div>
 
-            <!-- Username -->
+           
             <div class="mb-3">
               <label class="form-label">Username</label>
               <input type="text" name="username" class="form-control" required>
             </div>
 
-            <!-- Password -->
+            
             <div class="mb-3">
               <label class="form-label">Password</label>
               <input type="password" name="password" class="form-control" required>
             </div>
 
-            <!-- Forgot Password -->
+           
             <div class="mb-3 text-end">
               <a href="email/forgot_password.php" class="text-danger">
                 Forgot Password?

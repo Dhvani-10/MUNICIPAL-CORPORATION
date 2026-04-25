@@ -4,7 +4,7 @@ if(!$conn){
     die("Connection Failed: " . mysqli_connect_error());
 }
 
-// Fetch all notices
+
 $noticeResult = mysqli_query($conn, "SELECT * FROM notice ORDER BY created_at DESC");
 ?>
 
@@ -21,7 +21,7 @@ $noticeResult = mysqli_query($conn, "SELECT * FROM notice ORDER BY created_at DE
 
 <main class="main">
 
-<!-- Page Title -->
+
 <div class="page-title dark-background" style="background-image: url(assets/img/h1.jpeg);">
     <div class="container position-relative">
         <h1>Notice</h1>
@@ -34,7 +34,7 @@ $noticeResult = mysqli_query($conn, "SELECT * FROM notice ORDER BY created_at DE
     </div>
 </div>
 
-<!-- Notices Section -->
+
 <section class="section">
     <div class="container">
         <div class="row justify-content-center">

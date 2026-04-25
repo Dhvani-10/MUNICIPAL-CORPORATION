@@ -10,7 +10,7 @@ $edit_id = "";
 $edit_title = "";
 $edit_description = "";
 
-/* ------------------ ADD NOTICE ------------------ */
+
 if(isset($_POST['add_notice'])){
     $title = trim($_POST['title']);
     $description = trim($_POST['description']);
@@ -28,7 +28,6 @@ if(isset($_POST['add_notice'])){
     }
 }
 
-/* ------------------ DELETE NOTICE ------------------ */
 if(isset($_GET['delete_id'])){
     $del_id = $_GET['delete_id'];
     mysqli_query($conn,"DELETE FROM notice WHERE id='$del_id'");
@@ -36,7 +35,7 @@ if(isset($_GET['delete_id'])){
     exit();
 }
 
-/* ------------------ EDIT FETCH ------------------ */
+
 if(isset($_GET['edit_id'])){
     $edit_id = $_GET['edit_id'];
     $result = mysqli_query($conn,"SELECT * FROM notice WHERE id='$edit_id'");
@@ -46,7 +45,7 @@ if(isset($_GET['edit_id'])){
     $edit_description = $data['description'];
 }
 
-/* ------------------ UPDATE NOTICE ------------------ */
+
 if(isset($_POST['update_notice'])){
     $id = $_POST['notice_id'];
     $title = trim($_POST['title']);
@@ -75,7 +74,7 @@ $notices = mysqli_query($conn,"SELECT * FROM notice ORDER BY created_at DESC");
 <title>Admin - Manage Notices</title>
 
 <style>
-/* same CSS as before */
+
 body{font-family: Arial;background:#f4f6f9;margin:0}
 .container{width:85%;margin:40px auto}
 .card{background:white;padding:20px;border-radius:8px;box-shadow:0 0 10px rgba(0,0,0,0.1);margin-bottom:20px}

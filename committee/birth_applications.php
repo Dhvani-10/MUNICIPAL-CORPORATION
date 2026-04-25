@@ -1,14 +1,13 @@
 <?php
 $conn = mysqli_connect("localhost","root","","nmc");
 
-// Filter (optional)
+
 $status_filter = "";
 if(isset($_GET['status'])){
     $status = $_GET['status'];
     $status_filter = "WHERE status='$status'";
 }
 
-// Fetch data
 $query = mysqli_query($conn,"SELECT * FROM birth_applications $status_filter ORDER BY id DESC");
 ?>
 
@@ -23,7 +22,7 @@ body{
     background:#f4f6f9;
 }
 
-/* Layout */
+
 .container{
     width:95%;
     margin:30px auto;
@@ -34,7 +33,7 @@ h2{
     margin-bottom:20px;
 }
 
-/* Filter buttons */
+
 .filter-btns{
     margin-bottom:15px;
 }
@@ -53,7 +52,7 @@ h2{
     background:#084298;
 }
 
-/* Table */
+
 table{
     width:100%;
     border-collapse:collapse;
@@ -77,12 +76,12 @@ tr:hover{
     background:#f1f1f1;
 }
 
-/* Status colors */
+
 .pending{color:orange;font-weight:bold;}
 .approved{color:green;font-weight:bold;}
 .rejected{color:red;font-weight:bold;}
 
-/* Buttons */
+
 .action-btn{
     padding:6px 10px;
     color:white;
@@ -105,7 +104,7 @@ tr:hover{
 
 <h2>Birth Certificate Applications</h2>
 
-<!-- FILTER -->
+
 <div class="filter-btns">
     <a href="birth_applications.php">All</a>
     <a href="birth_applications.php?status=Pending">Pending</a>
